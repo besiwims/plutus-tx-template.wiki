@@ -13,9 +13,9 @@ c) Move next to data structures and functions in the plutus ledger modules, cont
 d) Write down the background you feel you need to make sense of Plutus development: Haskell background, EUTXO model, Category Maths, Lambda 
 concepts, unusual haskell symbols,Plutus validation patterns and above all never think you will understand this quickly because it was built with security in mind. Live help is available from Coxygen Global and Intersect Developer Advocate Open Source support.
 
-#### 3. [Videos Plutus Pioneer Program Iteration 1, 2, 3 & 4; IOG Academy Haskell Tutorials](https://www.youtube.com/@iogacademy/videos)
+e) [Videos Plutus Pioneer Program Iteration 1, 2, 3 & 4; IOG Academy Haskell Tutorials](https://www.youtube.com/@iogacademy/videos)
 
-### 4. Contents
+## 3. Contents
 
 1.  [30 Lists of Plutus Examples](https://github.com/besiwims/plutus-tx-template/wiki/30-Lists-of-Plutus-Examples)
 1.  [30 Lists of Plutus Examples Example Code](https://github.com/besiwims/plutus-tx-template/wiki/30-Lists-of-Plutus-Examples-Example-Code)
