@@ -14,3 +14,5 @@ Contents
 1.  [Simplified Contract Monad with example](https://github.com/besiwims/plutus-tx-template/wiki/Simplified-Contract-Monad-with-example)
 1.  [State Machine A Simple Voting Contract](https://github.com/besiwims/plutus-tx-template/wiki/State-Machine-A-Simple-Voting-Contract)
 1.  [TxInfo](https://github.com/besiwims/plutus-tx-template/wiki/TxInfo)
+
+By Developer Advocate (Bernard Sibanda)
