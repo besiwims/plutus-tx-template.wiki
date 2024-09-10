@@ -1,4 +1,4 @@
-Welcome to the Plutus Exploration
+Welcome to Plutus
 
 Contents
 
