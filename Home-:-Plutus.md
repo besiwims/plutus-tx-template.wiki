@@ -1,4 +1,6 @@
-## 1. Welcome to Plutus
+## 1. Welcome to Plutus - rPAD-Pheidippides
+
+![image](https://github.com/user-attachments/assets/56de2786-23ac-455b-9929-d649cf35411d)
 
 How to use these documents. The purpose of these documents is to introduce developers to Plutus Smart Contract design with details on ledger modules, structure of Plutus validator and examples to help make things easy.
 
