@@ -1,19 +1,19 @@
-### Welcome to Plutus
+## Welcome to Plutus
 
 How to use these documents. The purpose of these documents is to introduce developers to Plutus Smart Contract design with details on ledger modules, structure of Plutus validator and examples to help make things easy.
 
-### How to use these docs.
+## How to use these docs.
 
-## Start by looking at 30 simple examples with ommitted logic.
+Start by looking at 30 simple examples with ommitted logic.
 
-## Move on the 30 examples with simplified logic and by the time you finish 60 examples, you mind would have changed how it understand functional haskell plutus programming. The mind will also begin to map complex terms.
+Move on the 30 examples with simplified logic and by the time you finish 60 examples, you mind would have changed how it understand functional haskell plutus programming. The mind will also begin to map complex terms.
 
-## Move next to data structures and functions in the plutus ledger modules, contract monad and state machine. Compare Solidity and Plutus code.
+Move next to data structures and functions in the plutus ledger modules, contract monad and state machine. Compare Solidity and Plutus code.
 
-## Write down the background you feel you need to make sense of Plutus development: Haskell background, EUTXO model, Category Maths, Lambda 
- concepts, unusual haskell symbols,Plutus validation patterns and above all never think you will understand this quickly because it was built with security in mind. 
+Write down the background you feel you need to make sense of Plutus development: Haskell background, EUTXO model, Category Maths, Lambda 
+concepts, unusual haskell symbols,Plutus validation patterns and above all never think you will understand this quickly because it was built with security in mind. Live help is available from Coxygen Global and Intersect Developer Advocate Open Source support.
 
-## [Videos Plutus Pioneer Program Iteration 1, 2,3 & 4; IOG Academy Haskell Tutorials](https://www.youtube.com/@iogacademy/videos). Live help is available from Coxygen Global and Intersect Developer Advocate Open Source support.
+## [Videos Plutus Pioneer Program Iteration 1, 2, 3 & 4; IOG Academy Haskell Tutorials](https://www.youtube.com/@iogacademy/videos)
 
 ### Contents
 
