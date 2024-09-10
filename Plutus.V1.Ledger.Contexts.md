@@ -196,3 +196,5 @@ In this script:
 
 ### Conclusion
 These examples showcase the practical use of functions from `Plutus.V1.Ledger.Contexts` in writing Plutus smart contracts. They demonstrate common validation tasks such as verifying signatures, checking values paid to addresses, ensuring specific outputs are spent, and more.
+
+[Plutus.V1.Ledger.Contexts](https://doitwithlovelace.io/haddock/plutus-ledger-api/html/Plutus-V1-Ledger-Contexts.html)
