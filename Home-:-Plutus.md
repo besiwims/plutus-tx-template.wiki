@@ -30,5 +30,6 @@ e) [Videos Plutus Pioneer Program Iteration 1, 2, 3 & 4; IOG Academy Haskell Tut
 1.  [State Machine A Simple Voting Contract](https://github.com/besiwims/plutus-tx-template/wiki/State-Machine-A-Simple-Voting-Contract)
 1.  [TxInfo](https://github.com/besiwims/plutus-tx-template/wiki/TxInfo)
 1.  [Plutus vs Solidity : Property Smart Contract](https://github.com/besiwims/plutus-tx-template/wiki/Plutus-vs-Solidity-:-Property-Smart-Contract)
+1.  [Ledger.Tx.Constraints](https://github.com/besiwims/plutus-tx-template/wiki/Ledger.Tx.Constraints)
 
 By Developer Advocate (Bernard Sibanda)
