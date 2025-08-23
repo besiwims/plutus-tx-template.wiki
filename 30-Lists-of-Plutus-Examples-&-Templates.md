@@ -1,4 +1,17 @@
-Sure! Here’s a list of 30 Cardano Plutus smart contract examples, ranging from simple to complex:
+Welcome to rPAD - Pheidippides: a Cardano Smart Contract rapid application development examples, tools and templates.
+
+Aim: 
+-improve Cardano Developer Experience
+
+Objectives:
+- create many examples and templates to speed up Cardano Smart Contract Development
+- create tools, mvps and processing for developers
+- upgrade existing tools for development
+- produce and provide open source easy to use documentations
+
+[Plutus Haddock Simplified](https://haskell-plutus.gitbook.io/coxygen-global/)
+
+A list of 30 Cardano Plutus smart contract examples, ranging from simple to complex:
 
 1. **Hello World**
 2. **Simple Token Minting**
@@ -32,8 +45,6 @@ Sure! Here’s a list of 30 Cardano Plutus smart contract examples, ranging from
 30. **Advanced Financial Derivatives Contract**
 
 These examples cover a range of use cases and complexities in the Plutus ecosystem.
-
-Certainly! Here are example Plutus smart contracts for the first 10 use cases, with explanations:
 
 ### 1. Hello World
 ```haskell
