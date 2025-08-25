@@ -19,7 +19,7 @@ e) [Videos Plutus Pioneer Program Iteration 1, 2, 3 & 4; IOG Academy Haskell Tut
 
 ## 3. Contents
 
-1.  [30 Lists of Plutus Examples](https://github.com/besiwims/plutus-tx-template/wiki/30-Lists-of-Plutus-Examples)
+1.  [30 Lists of Plutus Examples](https://github.com/besiwims/plutus-tx-template/wiki/30-Lists-of-Plutus-Examples-&-Templates)
 1.  [30 Lists of Plutus Examples Example Code](https://github.com/besiwims/plutus-tx-template/wiki/30-Lists-of-Plutus-Examples-Example-Code)
 1.  [Plutus.V1.Ledger.Address](https://github.com/besiwims/plutus-tx-template/wiki/Plutus.V1.Ledger.Address)
 1.  [Plutus.V1.Ledger.Contexts](https://github.com/besiwims/plutus-tx-template/wiki/Plutus.V1.Ledger.Contexts)
