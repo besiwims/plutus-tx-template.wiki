@@ -6,6 +6,10 @@
 
 [Plutus-tx-template](https://github.com/besiwims/plutus-tx-template)
 
+<img width="1857" height="716" alt="image" src="https://github.com/user-attachments/assets/15b3d80f-5dff-49af-b164-96d6ab9b7ddf" />
+
+The above shows a need for us to improve on PRs and Peer Review practices.
+
 ## What to do
 
 1. **Fork the repo**
